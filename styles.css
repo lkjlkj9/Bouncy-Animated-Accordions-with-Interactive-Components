@@ -1,0 +1,111 @@
+:root {
+  --b-r: 8px;
+  --br: 1px solid white;
+}
+
+@font-face {
+  font-family: "Bebas";
+  src: url(fonts/BebasNeue-Regular.ttf);
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url(fonts/Inter-VariableFont_opsz\,wght.ttf);
+}
+
+body {
+  background-color: white;
+  background-image: url("/Background.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter";
+}
+
+h1 {
+  font-size: 90px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: black;
+  font-family: "Bebas";
+}
+
+.accordion {
+  margin-bottom: 15px;
+  box-shadow: 0 0 40px 10px rgba(225, 64, 0, 0.1);
+}
+
+.accordion-box {
+  width: 700px;
+}
+
+.accBtn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+  background-color: white;
+
+  border: var(--br);
+  border-radius: var(--b-r);
+}
+
+.accBtn.active {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.question {
+  font-family: "Inter";
+  font-size: 22px;
+  margin-left: 24px;
+  font-weight: 700;
+}
+.drop-content {
+  display: none;
+  background-color: white;
+  height: 0;
+  border-bottom-left-radius: var(--b-r);
+  border-bottom-right-radius: var(--b-r);
+  padding: 20px;
+}
+.drop-content.active {
+  display: block;
+  height: min-content;
+  border-top: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+.content {
+  display: block;
+  font-size: 17px;
+}
+
+.arrow {
+  transition: transform 0.3s;
+  font-size: 28px;
+  margin-right: 24px;
+}
+
+.arrow.active {
+  transform: rotate(180deg);
+}
+
+.dropbtn {
+  height: 44px;
+  text-align: center;
+  border-radius: 3px;
+  border: none;
+  background: rgba(255, 138, 0, 1);
+  color: white;
+  padding: 5px 15px;
+  margin-top: 20px;
+
+  font-size: 17px;
+}
